@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.quiz-container {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    width: 90%;
+    max-width: 550px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.heading h1 {
+    color: #ff5e78;
+}
+
+.heading p {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.question {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.options button {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    background: #f7f7f7;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: left;
+}
+
+.options button:hover {
+    transform: scale(1.03);
+    background: #ffe4e9;
+}
+
+.correct {
+    background-color: #b6f2c2 !important;
+}
+
+.incorrect {
+    background-color: #f7b2b2 !important;
+}
+
+#next-btn {
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background: #ff5e78;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    display: none;
+}
+
+#next-btn:hover {
+    background: #ff3e5e;
+}
+
+#results {
+    margin-top: 20px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-align: center;
+    color: #444;
+}
+
+/* Birthday Screen */
+/* .birthday-screen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    text-align: center;
+    padding: 40px;
+    animation: fadeIn 1s ease-in-out;
+} */
+
+/* .birthday-screen h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.birthday-screen h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.birthday-screen p {
+    font-size: 1.2rem;
+    line-height: 1.7; */
+/* } */
+
+.birthday-screen {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+
+    display: flex;
+    flex-direction: column;          /* 👈 vertical layout */
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 40px;
+    gap: 25px;                       /* 👈 space between items */
+
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.birthday-screen h1 {
+    font-size: 3.2rem;
+    letter-spacing: 2px;
+}
+
+.birthday-screen h2 {
+    font-size: 1.9rem;
+    font-weight: 500;
+}
+
+.birthday-screen p {
+    font-size: 1.3rem;
+    line-height: 1.8;
+    max-width: 600px;
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
