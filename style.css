@@ -120,25 +120,23 @@ body {
     font-size: 1.2rem;
     line-height: 1.7; */
 /* } */
-
 .birthday-screen {
-    display: none;
+    display: none;                 /* hidden initially */
     position: fixed;
     inset: 0;
     background: linear-gradient(135deg, #ff758c, #ff7eb3);
     color: white;
 
-    display: flex;
-    flex-direction: column;          /* 👈 vertical layout */
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 
     text-align: center;
     padding: 40px;
-    gap: 25px;                       /* 👈 space between items */
-
+    gap: 25px;
     animation: fadeIn 1.2s ease-in-out;
 }
+
 
 .birthday-screen h1 {
     font-size: 3.2rem;
