@@ -5,7 +5,7 @@ const questions = [
             "Priyatama priyatama - from Majili",
             "Priyatama neevachata kusalama - from Guna"
         ],
-        answer : "Priyatama neevachata kusalama"
+        answer : "Priyatama neevachata kusalama - from Guna"
     },
     {
         question : "What is the first thing i had bought for you?",
